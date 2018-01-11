@@ -16,4 +16,6 @@ solustion lab. HANA CHOI / publisher & front-side develpoer <br>
 개발 기한 : <br>
 2017.12.01 ~ 2018.02.28<br>
 
+우리의 목표 : <br>
+1일 1 commit 지향 -> 월~금 <br>
 
